@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.body {
+    font-family: "Yeseva One", serif;
+}
+
+
+.is form{
+    display: flex;
+}
+.container-fluid .nav-link{
+    color: rgb(0, 0, 0);
+}
+.container-fluid {
+    font-family: sans-serif;
+   
+}
+.nav-item .nav-link:hover{
+    color: rgb(0, 0, 0);
+}
+.nav-item {
+    font-size: 12px;
+}
+.cell{
+    margin-top: -18px;
+}
+.text{
+    color: #1F2B6C;
+    font-weight: medium;
+    font-size: 16px;
+}
+.none{
+    color: #159EEC;
+    font-size: 13px;
+}
+#location{
+    margin-left: 21px;
+}
+#nav2 form{
+    display: flex;
+}
+.res{
+    background-size: cover;
+    width: 100%;
+}
+.im{
+    background-image: url(./assets/Group\ 177.svg);
+    background-size: cover;
+   
+}
+.gap{
+    display: inline-block;
+}
+.head{
+    top: 380px;
+  
+    position: absolute;
+}
+.mainsw{
+   text-align: center;
+}
+.arrow::after{
+    content: "";
+    background-image: url(./assets/Vector\ \(27\).svg);
+    display: inline-block;
+    height: 20px;
+    width: 20px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    margin-bottom: -7px;
+    margin-left: 4px;
+
+}
+.arrow{
+    font-size: 13px;
+    color: #159EEC;
+}
+
+.row .col-3{
+    border: 1ox solid red;
+}
+#section{
+    display: flex;
+}
+.col1{
+    
+box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+}
+.col:hover{
+    background-color: #1F2B6C;
+    color: white;
+  
+}
+.col{
+    padding: 30px;
+}
+.bef::before{
+    content: "";
+    background-image: url(./assets/Rectangle\ 9.svg);
+    display: inline-block;
+    height: 10px;
+    width: 10px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    margin-bottom: 0px;
+    margin-left: 4px;
+
+}
+.sec ul li{
+    list-style-type: none;
+}
